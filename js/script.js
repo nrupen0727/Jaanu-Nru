@@ -29,19 +29,19 @@ const WEDDING_CONFIG = {
     },
     {
       name: "Jaanu's Rituals",
-      venue: "Jaanu's Home",
-      mapUrl: 'https://maps.app.goo.gl/62Lep2MV7WaEYMTQ6',
+      venue: "Umiya-Arbuda Farm",
+      mapUrl: 'https://maps.app.goo.gl/KxxtXhA8xkD6bcpBA',
       events: [
-        { name: 'Grahshanti', time: '7:00 AM onwards', date: '4th February 2027' },
-        { name: 'Mameru', time: '7:00 AM onwards', date: '4th February 2027' },
+        { name: 'Lagan Lekhan', time: '9:30 AM onwards', date: '4th February 2027' },
+        { name: 'Grahshanti', time: '1:15 PM onwards', date: '4th February 2027' },
       ],
     },
   ],
   // Row 2: single-event cards
   events: [
-    { name: 'Mehendi', time: '5:00 PM onwards', date: '3rd February 2027', venue: 'Ahmedabad', portrait: 'assets/images/mehendi-couple.png', portraitNudge: -9.5, mapQuery: 'Ahmedabad, Gujarat, India' },
+    { name: 'Mehendi', time: '5:00 PM onwards', date: '3rd February 2027', venue: 'Umiya-Arbuda Farm', portrait: 'assets/images/mehendi-couple.png', portraitNudge: -9.5, mapUrl: 'https://maps.app.goo.gl/KxxtXhA8xkD6bcpBA' },
     { name: 'Garba', time: '6:00 PM onwards', date: '5th February 2027', venue: 'Madhuvan Party Plot, Koba Circle', note: 'ft. Bhumik Shah', portrait: 'assets/images/sangeet-couple.png', portraitNudge: -3.2, mapQuery: 'Madhuvan Party Plot, Koba Circle, Gujarat, India' },
-    { name: 'Wedding', time: 'Baarat 2:00 PM<br>Rituals 5:30 PM', date: '7th February 2027', venue: 'Infocity Club and Resort', portrait: 'assets/images/wedding-couple.png', portraitNudge: -2.9, mapQuery: 'Infocity Club and Resort, Gujarat, India' },
+    { name: 'Wedding', time: 'Baarat 1:30 PM<br>Rituals 5:30 PM', date: '7th February 2027', venue: 'Infocity Club and Resort', portrait: 'assets/images/wedding-couple.png', portraitNudge: -2.9, mapQuery: 'Infocity Club and Resort, Gujarat, India' },
   ],
   story: "What once felt like a dream is now our reality. From sharing classrooms to sharing a lifetime, from growing up together to growing old in love—this is only the beginning.",
   gallery: {
